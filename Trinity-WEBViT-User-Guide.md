@@ -34,7 +34,7 @@ The first table is related to experimental data. It contains the columns: Organi
 ***
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/78855630/140801880-e9dd6091-53c1-4642-9cf0-d856b1822997.png" alt="Image1"/>
+  <img src="https://user-images.githubusercontent.com/78855630/140801880-e9dd6091-53c1-4642-9cf0-d856b1822997.png" alt="Image2"/>
 </p>
 
 ***
@@ -45,7 +45,29 @@ This way you can assess the quality of the assembled transcriptomes.
 ***
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/78855630/140802012-d44e9174-1e02-4847-b272-7c69ac47e383.png" alt="Image1"/>
+  <img src="https://user-images.githubusercontent.com/78855630/140802012-d44e9174-1e02-4847-b272-7c69ac47e383.png" alt="Image3"/>
 </p>
 
 ***
+
+# ID Mapping
+
+The first function is our customized ID Mapping. It is based on the data present in the [ID Mapping table](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/README) provided by Uniprot merged with [NCBI's Gene Info](https://ftp.ncbi.nih.gov/gene/DATA/README) data 
+
+This tool uses the text present in the `Type text to search` region to perform the search in the database. The table has the columns: UniprotKB-AC, UniprotKB-ID, Gene ID, Symbol, RefSeq, Ncbi Taxon and Description. You can search for all these terms by clicking on `String Type`, except for the search for `description`.
+
+***
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140803196-6d7ab69b-de6c-4631-b4d0-fa028c937669.png" alt="Image4"/>
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140803206-2d050e1a-f926-4f6d-83c8-6be1c6a0a6df.png" alt="Image5"/>
+</p>
+
+***
+
+In Blue, it is the data that can be clicked and redirected to specific websites to acquire more information:
+* UniprotKB-AC column data is redirected to uniprot.org/uniprot/`uniprotid`;
+* Gene ID and Symbol column data is redirected to ncbi.nlm.nih.gov/gene/?term=`geneid/symbol`;
+* RefSeq column data redirects to ncbi.nlm.nih.gov/protein/`refseq`;
+* The data from the Ncbi Taxon column is redirected to ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=`ncbitaxon`.
