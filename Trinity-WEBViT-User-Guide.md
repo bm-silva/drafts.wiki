@@ -1,4 +1,4 @@
-# Trinity WEBViT User Guide
+# Introduction
 
 Besides many organisms have had their genomes completely sequenced, biologists frequently go to the field for collecting specimens and would benefit of a gene discovery approach. It would be nice if they could glance the amount of proteins that could be revealed form 50% up to 100% of their lengths, and the corresponding expression level in Transcripts per Million of the discovered genes. Therefore, we set out to determine these parameters with a panel of organisms which would inspire the investigation of similar ones. We are making about 20 organisms available, in an increasing number of reads used for transcriptome assembly (5, 12, 25, 50, 75, 100 million) and using 100 Mi + reads:
 
