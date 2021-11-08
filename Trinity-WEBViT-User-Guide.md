@@ -71,3 +71,24 @@ In Blue, it is the data that can be clicked and redirected to specific websites 
 * Gene ID and Symbol column data is redirected to ncbi.nlm.nih.gov/gene/?term=`geneid/symbol`;
 * RefSeq column data redirects to ncbi.nlm.nih.gov/protein/`refseq`;
 * The data from the Ncbi Taxon column is redirected to ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=`ncbitaxon`.
+
+***
+
+# Transcript Annotation
+
+On the `transcripts annotations` page you can search for identifiers that will help you find a specific protein or enzyme in the annotation of transcripts/genes assembled by Trinity. This data is extracted from the BlastX and BlastP results and then paired with the data contained in our custom ID Mapping table. Alignment was performed in 2 different databases:
+* Complete Proteomes, from Uniprot;
+* Proteome of the organism.
+
+It is possible to search by the following terms: `Transcript ID`, `UniprotKB-AC`, `UniprotKB-ID`, `Gene ID`, `Gene Symbol`, `RefSeq`, `NCBITaxon `and by words contained in the `description `of each identifier. The time to fill the table depends on the number of reads used in each assembly and the amount of results contained in the database. For example, a search for a generic term, which will return a large number of rows, takes longer than a more specific term, and a search in a larger transcriptome will also take longer than a smaller transcriptome. Be aware of your browser's memory usage, a search that returns a large amount of data can crash your browser! Remember: it is possible to use the `Search`field, inside the table, to filter the data.
+
+***
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140804566-f1bfae4c-3142-409a-874c-1f7b571bb5b3.png" alt="Image6"/>
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140804560-01b3dfc6-7a45-4b48-99f0-5783769c34d5.png" alt="Image5"/>
+</p>
+
+***
