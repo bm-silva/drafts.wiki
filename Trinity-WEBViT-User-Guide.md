@@ -161,7 +161,33 @@ The values in the graph were calculated using `logFPKM + 1`. You can click anywh
 ***
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/78855630/140952875-f2137f32-0788-4d91-9904-a219e57479f8.png" alt="Image12"/>
+  <img src="https://user-images.githubusercontent.com/78855630/140952875-f2137f32-0788-4d91-9904-a219e57479f8.png" alt="Image13"/>
+</p>
+
+***
+
+# Cross-Sample Differential Expression Data
+
+In Cross-Sample expression data pages we have first select the specie and the number of reads to start the analysis. After selecting the organism, a table will be created containing all cross-samples data available. Then, you need to select a pairwise match, exactly as present in the table (Sample A vs Sample B). In the end, you have set the heatmap parameters same as in Multi-Sample page.
+
+***
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140966411-adb47b20-20c5-46ef-8694-615735bd5add.png" alt="Image14"/>
+</p>
+
+***
+
+* A Volcano and a MA graph will be plotted. Their titles will have 2 information: (1) number of variables present in the graph and (2) how many are significant (FDR < 0.05);
+* A heatmap graph will also be plotted with only the replicates present in the samples selected;
+* All graphs works similar as present in previous topics.
+
+# Cross-Sample Differential Expression Clusters
+
+***
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140968788-708f6e65-95bc-4905-b456-be0410a89cf7.png" alt="Image14"/>
 </p>
 
 ***
