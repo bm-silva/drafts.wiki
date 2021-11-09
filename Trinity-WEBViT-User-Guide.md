@@ -208,10 +208,23 @@ To properly generate the graphs, you have to match an existing pairwise group of
 # All Species Annotation
 
 In this page you can follow a desired protein/enzyme in all organisms BlastX results using the UniprotKB-AC ID or a eggNOG ID (KOG category). Here you can find the Trinity ID associated to its UniprotAC-ID, percentage of Identity and Hit Coverage, reads counts and its TPM value. This table facilitates the understanding of how a group of genes, or a particular gene, are expressed in all 20 present organisms.
+
 ***
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/78855630/140973432-5a67e74b-460d-4b25-8713-3418eda17e05.png" alt="Image14"/>
+  <img src="https://user-images.githubusercontent.com/78855630/140973432-5a67e74b-460d-4b25-8713-3418eda17e05.png" alt="Image15"/>
+</p>
+
+***
+
+# Feature Report
+
+Last but not least we have the feature report page. By using your cursor to click in any of blue Trinity ID, in any table, you will be opening this page with the `TrinityID to search` text area already filled in. To complete the run you have to provide the Specie and the Number of Reads. After clicking `Go!` will be plotted a heatmap graph of the transcripts and gene associated to the TrinityID written and a transcript and gene line graph will be also drawn. Further below a table will be created containing information about the **ORF ID**, the **Transcript ID**, the **Lenght**, if the **Strand** is `+` or `-`, the **lend** and **rend** and the **amino acid sequence** of that translated ORF. At the end of the page you can retrieve the Transcript Blast individual data, in a form of a graph. In this Blast graph, you can choose how many hits will be displayed (in case if the blast results contains more than 1 target), and different colors mean different reading phases.
+
+***
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140978154-f768bf1e-55b5-4d23-96e3-dbb2e9e52527.png" alt="Image16"/>
 </p>
 
 ***
