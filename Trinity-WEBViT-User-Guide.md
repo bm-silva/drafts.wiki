@@ -92,3 +92,76 @@ It is possible to search by the following terms: `Transcript ID`, `UniprotKB-AC`
 </p>
 
 ***
+
+In blue, you can use your cursor to click the Gene ID text and go to the Feature Report page of that particular gene, described further in this user guide. Pointing your cursor over the Annotation text area will pop up a message with the complete information in that field:
+
+***
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140942088-4c461fa1-c7e0-4dbe-b40d-b48e2db9b716.png" alt="Image10"/>
+</p>
+
+***
+
+# BLAST Data
+
+In this page you can retrieve all BlastX and BlastP data of the transcripts. Here we can find all genes and isoforms assembled by Trinity. All ORFs were calculated using the TransDecoder software. This page allows search into the database using Trinity ID and UniprotKB-ID. Two tables will be created, one for the BLAST results into Complete Proteomes and one for the Specie Proteome. Trinity ID's ending with `.p#` are the predicted ORFs from the TransDecoder output and corresponds to the BlastP annotation. Same as in the Transcript Annotation table, you can click the Trinity ID and go to the Feature Report Page of that particular gene.
+
+***
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140942097-019c8c89-e6c1-4c39-9df4-e781c9b7cbd7.png" alt="Image8"/>
+</p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140942095-0f09c610-ca12-40cf-8258-dd5cc137f948.png" alt="Image9"/>
+</p>
+
+***
+
+# HMMER and PFAM results
+
+Here you can retrieve the data related to the `hmmsearch` function present in the [HMMER](http://eddylab.org/software/hmmer/Userguide.pdf) software package. You can use the Trinity ID and Pfam Accession in the search field to gather the results. The table has columns indicating the Pfam alignment, accession, name and description. Clicking in the Query ID data, in blue, will open the Feature Report page and, clinking in the Pfam Accession data, will open the Pfam website of that selected accession: pfam.xfam.org/search/keyword?query=`pfamaccession`.
+
+***
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140944589-6b755923-355a-4af7-9f3a-ab5e88c7c5be.png" alt="Image11"/>
+</p>
+
+***
+
+# Multi-Sample HeatMap
+
+The Trinity RNAseq assemble pipeline uses a `.txt` file to separate the reads files in **samples** and **replicates**. All organisms in this work had their files described in this format. So, we have a page for multi-sample and cross-sample expression results. In the multi-sample page, all **samples** and **replicates** will be shown and, in the cross-sample pages, only the **replicates** of the selected samples will be considered.
+To plot the heatmap graph, first it is necessary to determine its parameters. The graph is fully interactive and you can change de parameters and plot a new graph over the existing one:
+
+* First, select the Specie and the Number of Reads used in the assembly;
+* In the Feature Type dropdown you can select the Genes or Transcripts to be shown;
+* Set the minimum fold change value to be considered;
+* Set the FDR value cutoff;
+* Set how many genes/transcripts will be shown in the x-axis of the graph;
+* Check the `Restrict to top most expressed` box if you want only the Trinity IDs with the highest FPKM values.
+
+***
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140949208-b9e41912-9014-414a-bd58-b73acbe7d0f4.png" alt="Image12"/>
+</p>
+
+***
+
+The values in the graph were calculated using `logFPKM + 1`. You can click anywhere in x-axis and inside the graph to open the Feature Report page the selected Trinity ID. This CanvasXpress graphs allows you to perform some actions:
+
+* Save the graph as `.png` file;
+* Move the Canvas anywhere inside you web browser page;
+* Get all data used to plot the graph in table form and further save the data, color the rows cells and transpose the data;
+* Open a `Explore Data` window to be able to filter the variables;
+* Open a Configure window to perform any kind of modification: change format, layout, properties, orientations and even change the graph types.
+
+***
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/78855630/140952875-f2137f32-0788-4d91-9904-a219e57479f8.png" alt="Image12"/>
+</p>
+
+***
