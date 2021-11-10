@@ -39,8 +39,12 @@ fetch(<URLpath>).then(function(response) {
 
 To fetch all data used in the index page, you can acesses the following paths:
 
+***
+
 * `/databases/organisms_data.csv` - Get all information about the reads experiments;
 * `/databases/trinity_report.csv` - Get all trinity report data.
+
+***
 
 These two URLs are the only ones that will return a plain text in a `.csv` format.
 
@@ -57,7 +61,11 @@ To perform a search in our customized Uniprot ID Mapping, you must provide two p
 
 Then, you need to use the following URL, changing the `stringType` and `stringID` parameters:
 
+***
+
 * `/api/fetchuniprotID/<stringType>/<stringID>`
+
+***
 
 # Database IDs
 
@@ -91,7 +99,11 @@ All database ID's follow the pattern: `organism + number of million of reads` (e
 
 To fetch transcript annotation you need to provide the Database ID (`database_id`) of your organism of choice and what you want to search (`text`). With that, just use the following URL:
 
+***
+
 * `/api/<database_id>/getannotations/<text>`
+
+***
 
 For each result, the returned JSON has 3 columns:
 
@@ -103,10 +115,14 @@ For each result, the returned JSON has 3 columns:
 
 For the Blast Data, we have 4 URL (change the `<text>` parameter to a proper term):
 
+***
+
 * `/api/<database_id>/getBlastResults_specie/<text>` - To fetch Blast results from the organism's proteome and using the Trinity ID;
 * `/api/<database_id>/getBlastResults_specie/<text>/accessionID` - To fetch Blast results from the organism's proteome and usign the UniprotKB-ID;
 * `/api/<database_id>/getBlastResults_cp/<text>` - To fetch Blast results from the complete proteome and using the Trinity ID;
 * `/api/<database_id>/getBlastResults_cp/<text>/accessionID` - To fetch Blast results from the complete proteome and using the UniprotKB-ID;
+
+***
 
 For each result, the returned JSON has 12 columns:
 
@@ -127,9 +143,12 @@ For each result, the returned JSON has 12 columns:
 
 For the HMMER and Pfam data, we have 2 URL (change the `<text>` parameter to a proper term):
 
-* `/api/<database_id>/getHMMPfamresults/<text>` - To fetch using Trinity ID;
+***
 
+* `/api/<database_id>/getHMMPfamresults/<text>` - To fetch using Trinity ID;
 * `/api/<database_id>/getHMMPfamresults/pfamAC/<text>` - To fetch using Pfam Accession
+
+***
 
 For each result, the returned JSON has 8 columns:
 
@@ -168,21 +187,74 @@ The experiment information URL return a JSON with 4 columns:
 * 2: Sample ID;
 * 3: Sample Name.
 
-# Cross sample DE data
+# Cross-Sample DE Data
 
-/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/MAnV # get data for teh MA and volcano graphs
+For the Cross-Sample differencial expression data, you can retrieve information about the pair of samples available with the following URL:
 
-/api/<database_id>/database/info/samples # create table of cross samples available
+***
 
-/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/<minFC>/<maxFDR> # fazer o heatmap do cross samples
+* `/api/<database_id>/database/info/samples` - This URL is also used to create the table present in the web page;
 
-/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/<minFC>/<maxFDR>/mostExpressed # fazer o heatmap do cross samples of most expressed genes/transcripts
+***
 
-# Cross samples clusters
+This will return a JSON with 2 columns:
 
-/api/<database_id>/database/crosssample/clusters/<clusterID>/<clusterNumber> # get trinity ids and their FPKM values
+* 0: Sample A Name;
+* 1: Sample B Name.
 
-/api/<database_id>/database/crosssample/clusters/info # criar a tabela para fazer quais clusters estão disponíveis
+Next, we have 3 URL to gather the FPKM values related to the genes/transcripts in each pair of samples:
+
+***
+
+* `/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/MAnV` - To get data for the MA and volcano graphs;
+
+***
+
+This will return a JSON with 2 columns:
+
+* 0: Sample A Name;
+* 1: Sample B Name.
+
+***
+
+* `/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/<minFC>/<maxFDR>` - To get the heatmap parameters;
+
+* `/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/<minFC>/<maxFDR>/mostExpressed` - To get the heatmap parameters of the most expressed genes/transcripts
+
+***
+
+Remember to change the `<sampleA>` and `<sampleB>` parameters with a valid available pair. The `<minFC>`, `<maxFDR>` and `<featureType>` parameters work similar as in the previous topic.
+
+# Cross-Samples Clusters
+
+Similar to the  Cross-Sample DE Data topic, we have a URL to get the available clusters and a URL to get expression levels:
+
+***
+
+* `/api/<database_id>/database/crosssample/clusters/info` - Also used to create the table in the web interface to get all available clusters IDs and Numbers;
+
+***
+
+This will return a JSON with 4 columns:
+
+* 0: Cluster ID;
+* 1: Cluster Number;
+* 2: Analysis Group Name.
+* 3: Analysis Name (isoforms_clusters or genes_clusters).
+
+***
+
+* `/api/<database_id>/database/crosssample/clusters/<clusterID>/<clusterNumber>` - To get Trinity IDs and their FPKM values in the indicated cluster;
+
+***
+
+This will return a JSON with 3 columns:
+
+* 0: Trinity ID;
+* 1: Sample Name;
+* 2: FPKM value.
+
+Remember to set an available `<clusterID>` and `<clusterNumber>` parameters!
 
 # Run Diamond
 
