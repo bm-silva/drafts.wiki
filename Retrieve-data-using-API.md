@@ -324,10 +324,58 @@ Change the `<stringtype>` to **uniprot**, if you are using a **UniprotKB-AC**, a
 
 # Feature Report
 
-/api/<database_id>/database/featurereport/expression/<featureID> # DE data of a trinity ID
+To fetch data about a specific Trinity ID, we have the following URL:
 
-/api/<database_id>/database/featurereport/expression/<featureType>/<featureID> # DE data of a trinity ID only for Genes or Transcripts (isoforms)
+***
 
-/api/<database_id>/database/featurereport/ORFS/graph/<featureID> # get ORF information (must be T only)
+* `/api/<database_id>/database/featurereport/expression/<TrinityID>` - To get DE data
 
-/api/<database_id>/database/featurereport/data/<featureID> # get annotation and sequence information (must be T only)
+***
+
+JSON columns:
+
+* 0: Trinity ID;
+* 1: Replicate Name;
+* 2: FPKM value.
+
+
+***
+
+* `/api/<database_id>/database/featurereport/expression/<featureType>/<TrinityID>` - to get DE data of the Trinity ID. Only for G or T (isoforms) at `<featureType>`
+
+***
+
+JSON columns:
+
+* 0: Trinity ID;
+* 1: Replicate Name;
+* 2: FPKM value.
+
+***
+
+* `/api/<database_id>/database/featurereport/ORFS/graph/<TrinityID>` - To get ORF information. `<TrinityID>` must be a Isoform.
+
+***
+
+JSON columns:
+
+* 0: ORF ID;
+* 1: Transcript ID;
+* 2: Lenght;
+* 3: Strand, `+` or `-`;
+* 4: Lend;
+* 5: Rend;
+* 6: Amino acid sequence.
+
+***
+
+* `/api/<database_id>/database/featurereport/data/<TrinityID>` - To get annotation and sequence information. `<TrinityID>` must be a Isoform.
+
+***
+
+JSON columns:
+
+* 0: Gene ID;
+* 1: Transcript ID;
+* 2: Annotation;
+* 3: Nucleotide Sequence.
