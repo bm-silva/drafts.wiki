@@ -145,11 +145,28 @@ For each result, the returned JSON has 8 columns:
 
 # Multi Sample Expression HeatMap
 
-/api/<database_id>/database/<minFC>/<maxFDR>/<featureType> # get expression data
+To fetch expression data to build your own graph/table, we have 3 URL to perform the searches:
 
-/api/<database_id>/database/<minFC>/<maxFDR>/<featureType>/mostExpressed #  get expression data of most expressed genes/transcripts
+* `/api/<database_id>/database/<minFC>/<maxFDR>/<featureType>` - To get all expression data;
 
-/api/<database_id>/database/info/experiments # information related to the samples and replicates
+* `/api/<database_id>/database/<minFC>/<maxFDR>/<featureType>/mostExpressed` - To get all expression data of most expressed genes/transcripts;
+
+* `/api/<database_id>/database/info/experiments` - To get information related to the samples and replicates of the chosen database;
+
+Change the `<minFC>` and `<maxFDR>` parameters to filter results with a minimum Fold Change and a FDR cutoff respectively. The `<featureType>` (**G** or **T**) allows you to search for **Genes (G)** or **Transcripts (T)**.
+
+For the expression data, each result return a JSON with 3 columns:
+
+* 0: Trinity ID;
+* 1: Replicate Name;
+* 2: FPKM value.
+
+The experiment information URL return a JSON with 4 columns:
+
+* 0: Replicate ID;
+* 1: Replicate Name;
+* 2: Sample ID;
+* 3: Sample Name.
 
 # Cross sample DE data
 
