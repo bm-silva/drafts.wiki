@@ -233,7 +233,7 @@ This will return a JSON with 8 columns:
 
 ***
 
-This tow expression URL will return a JSON with 3 columns:
+This two expression URL will return a JSON with 3 columns:
 
 * 0: Trinity ID;
 * 1: Replicate Name;
@@ -274,9 +274,26 @@ Remember to set an available `<clusterID>` and `<clusterNumber>` parameters!
 
 # Run Diamond
 
-/<database_id>/blastp/<query>
+To run a Diamond BlastP/BlastX with an our API its easy, just change de `<database_id>`, to you desired organism, and change use your query at the `<query>` parameter:
 
-/<database_id>/blastx/<query>
+* `/<database_id>/blastp/<query>` - For BlastP
+* `/<database_id>/blastx/<query>` - For BlastX
+
+This will return the following JSON:
+
+* qseqid: Trinity ID;
+* qlen: Trinity ID lenght;
+* sseqid: UniprotKB-AC ID;
+* slen: UniprotKB-AC ID lenght;
+* qstart: Trinity ID Start Alignment; 
+* qend: Trinity ID End Alignment;
+* sstart: UniprotKB-AC Start Alignment;
+* send: UniprotKB-AC End Alignment;
+* pident: Identity Percentage;
+* qcovhsp: Query Coverage;
+* scovhsp: Protein Coverage;
+* evalue: e-value;
+* bitscore: BitScore.
 
 # Annotation all species
 
