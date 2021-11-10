@@ -46,7 +46,18 @@ These two URLs are the only ones that will return a plain text in a `.csv` forma
 
 # ID Mapping
 
-/api/fetchuniprotID/<stringType>/<stringID>
+To perform a search in our customized Uniprot ID Mapping, you must provide two parameters: `stringType` and `stringID`:
+
+* uniprotKBAC - if you are using a UniprotKB-AC ID at `stringID` parameter;
+* uniprotKBID - using UniprotKB-ID;
+* geneID - using NCBI's Gene ID;
+* symbol - using a Gane Name/Symbol;
+* refSeq - using NCBI's RefSeq ID;
+* ncbiTaxon - using NCBItaxon ID;
+
+Then, you need to use the following URL, change the `stringType` and `stringID` parameters:
+
+* `/api/fetchuniprotID/<stringType>/<stringID>`
 
 # Transcript Annotation
 
