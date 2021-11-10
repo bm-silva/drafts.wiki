@@ -1,7 +1,48 @@
 # Index
+As written in [Wikipedia](https://en.wikipedia.org/wiki/API):
 
-/databases/organisms_data.csv
-/databases/trinity_report.csv
+> An application programming interface (API) is a connection between computers or between computer programs. In contrast to a user interface, which connects a computer to a person, an application programming interface connects computers or pieces of software to each other.
+
+In this tool you can retrieve your data using an API, which is accessed by a web URL and returning a JSON/Text. 
+Python3 example:
+
+```
+from urllib.request import urlopen
+import json
+
+# store the URL in url as parameter for urlopen
+url = <URLpath>
+
+# store the response of URL
+response = urlopen(url)
+
+# storing the JSON response from url in data
+data_json = json.loads(response.read())
+
+# print the json response
+print(data_json)
+```
+This code will return a list of all elements used to build the user interface or compose the graphs data. You can use the JavaScript Fetch function as well:
+
+```
+fetch(<URLpath>).then(function(response) {
+  var contentType = response.headers.get("content-type");
+  if(contentType && contentType.indexOf("application/json") !== -1) {
+    return response.json().then(function(json) {
+      // process your JSON further
+    });
+  } else {
+    console.log("No JSON!");
+  }
+});
+```
+
+To fetch all data used in the index page, you can acesses teh following paths:
+
+* `/databases/organisms_data.csv` - Get all information about the reads experiments;
+* `/databases/trinity_report.csv` - Get all trinity report data.
+
+These two URLs are the only ones that will return a plain text in a `.csv` format.
 
 # ID Mapping
 
