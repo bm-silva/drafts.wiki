@@ -62,7 +62,7 @@ Then, you need to use the following URL, changing the `stringType` and `stringID
 # Database IDs
 
 To perform a search using the API, you need to provide the database ID to indicate the specie an the number of reads used in the transcriptome assembly.
-All database ID's follow a pattern: `organism + number of million of reads` (e.g. aaegypti5, for _Aedes aegypti_ with 5 million reads used)
+All database ID's follow the pattern: `organism + number of million of reads` (e.g. aaegypti5, for _Aedes aegypti_ with 5 million reads used)
 
 | Specie |  5 Mi Database ID  |  12 Mi Database ID  |  25 Mi Database ID  |  50 Mi Database ID  |  75 Mi Database ID  |  100 Mi Database ID  |   All Reads Database ID  |
 | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
@@ -89,9 +89,9 @@ All database ID's follow a pattern: `organism + number of million of reads` (e.g
 
 # Transcript Annotation
 
-To fetch transcript annotation 
+To fetch transcript annotation you need to provide the Database ID (`database_id`) of your organism of choice and what you want to search (`textID`). With that, just use the following URL:
 
-/api/<database_id>/getannotations/<textID>
+* `/api/<database_id>/getannotations/<textID>`
 
 # Blast Data
 
