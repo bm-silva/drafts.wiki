@@ -3,8 +3,8 @@ As written in [Wikipedia](https://en.wikipedia.org/wiki/API):
 
 > An application programming interface (API) is a connection between computers or between computer programs. In contrast to a user interface, which connects a computer to a person, an application programming interface connects computers or pieces of software to each other.
 
-In this tool you can retrieve your data using an API, which is accessed by a web URL and returning a JSON/Text. 
-Python3 example:
+In this tool you can retrieve your data using an API, which is accessed by a web URL returning a JSON text format. 
+You can sue your desired programing language to perform the data acquisition, down below we have a Python3 example:
 
 ```
 from urllib.request import urlopen
@@ -37,7 +37,7 @@ fetch(<URLpath>).then(function(response) {
 });
 ```
 
-To fetch all data used in the index page, you can acesses teh following paths:
+To fetch all data used in the index page, you can acesses the following paths:
 
 * `/databases/organisms_data.csv` - Get all information about the reads experiments;
 * `/databases/trinity_report.csv` - Get all trinity report data.
