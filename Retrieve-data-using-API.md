@@ -341,7 +341,7 @@ JSON columns:
 
 ***
 
-* `/api/<database_id>/database/featurereport/expression/<featureType>/<TrinityID>` - to get DE data of the Trinity ID. Only for G or T (isoforms) at `<featureType>`
+* `/api/<database_id>/database/featurereport/expression/<featureType>/<TrinityID>` - To get DE data of the Trinity ID. Only for G or T (isoforms) at `<featureType>`
 
 ***
 
