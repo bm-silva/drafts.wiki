@@ -281,19 +281,19 @@ To run a Diamond BlastP/BlastX with an our API its easy, just change de `<databa
 
 This will return the following JSON:
 
-* qseqid: Trinity ID;
-* qlen: Trinity ID lenght;
-* sseqid: UniprotKB-AC ID;
-* slen: UniprotKB-AC ID lenght;
-* qstart: Trinity ID Start Alignment; 
-* qend: Trinity ID End Alignment;
-* sstart: UniprotKB-AC Start Alignment;
-* send: UniprotKB-AC End Alignment;
-* pident: Identity Percentage;
-* qcovhsp: Query Coverage;
-* scovhsp: Protein Coverage;
-* evalue: e-value;
-* bitscore: BitScore.
+* **qseqid**: Trinity ID;
+* **qlen**: Trinity ID lenght;
+* **sseqid**: UniprotKB-AC ID;
+* **slen**: UniprotKB-AC ID lenght;
+* **qstart**: Trinity ID Start Alignment; 
+* **qend**: Trinity ID End Alignment;
+* **sstart**: UniprotKB-AC Start Alignment;
+* **send**: UniprotKB-AC End Alignment;
+* **pident**: Identity Percentage;
+* **qcovhsp**: Query Coverage;
+* **scovhsp**: Protein Coverage;
+* **evalue**: e-value;
+* **bitscore**: BitScore.
 
 # Annotation all species
 
