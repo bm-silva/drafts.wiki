@@ -89,25 +89,59 @@ All database ID's follow the pattern: `organism + number of million of reads` (e
 
 # Transcript Annotation
 
-To fetch transcript annotation you need to provide the Database ID (`database_id`) of your organism of choice and what you want to search (`textID`). With that, just use the following URL:
+To fetch transcript annotation you need to provide the Database ID (`database_id`) of your organism of choice and what you want to search (`text`). With that, just use the following URL:
 
-* `/api/<database_id>/getannotations/<textID>`
+* `/api/<database_id>/getannotations/<text>`
+
+For each result, the returned JSON has 3 columns:
+
+* 0: Gene ID;
+* 1: Transcript ID;
+* 2: Annotation;
 
 # Blast Data
 
-/api/<database_id>/getBlastResults_specie/<getBlastResults>
+For the Blast Data, we have 4 URL (change the `<text>` parameter to a proper term):
 
-/api/<database_id>/getBlastResults_specie/<getBlastResults>/accessionID # using uniprot ID
+* `/api/<database_id>/getBlastResults_specie/<text>` - To fetch Blast results from the organism's proteome and using the Trinity ID;
+* `/api/<database_id>/getBlastResults_specie/<text>/accessionID` - To fetch Blast results from the organism's proteome and usign the UniprotKB-ID;
+* `/api/<database_id>/getBlastResults_cp/<text>` - To fetch Blast results from the complete proteome and using the Trinity ID;
+* `/api/<database_id>/getBlastResults_cp/<text>/accessionID` - To fetch Blast results from the complete proteome and using the UniprotKB-ID;
 
-/api/<database_id>/getBlastResults_cp/<getBlastResults>
+For each result, the returned JSON has 12 columns:
 
-/api/<database_id>/getBlastResults_cp/<getBlastResults>/accessionID # using uniprot ID
+* 0: Trinity ID;
+* 1: UniprotKB-ID;
+* 2: Query Start;
+* 3: Query End;
+* 4: Query Coverage;
+* 5: Hit Start;
+* 6: Hit End;
+* 7: Hit Coverage;
+* 8: Percent Identity;
+* 9: e-value;
+* 10: BitScore;
+* 11: Database Source (Complete Proteomes or Organism Proteome);
 
 # HMMER and Pfam
 
-/api/<database_id>/getHMMPfamresults/<getHMMPfamresults> # using tirnity ID
+For the HMMER and Pfam data, we have 2 URL (change the `<text>` parameter to a proper term):
 
-/api/<database_id>/getHMMPfamresults/pfamAC/<getHMMPfamresults> # using Pfam Accession
+/api/<database_id>/getHMMPfamresults/<text> - To fetch using Trinity ID;
+
+/api/<database_id>/getHMMPfamresults/pfamAC/<text> - To fetch using Pfam Accession
+
+For each result, the returned JSON has 8 columns:
+
+* 0: Trinity ID;
+* 1: Query Start;
+* 2: Query End;
+* 3: PFAM Start Align;
+* 4: PFAM End Align;
+* 5: PFAM Accession;
+* 6: PFAM Domain Name;
+* 7: PFAM Domain Description;
+* 8: Domain Evalue;
 
 # Multi Sample expression heatmap
 
