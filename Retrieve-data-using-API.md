@@ -309,7 +309,7 @@ To use the API to search a eggNOG ID or a UniprotKB-AC in all species annotation
 
 ***
 
-Change the <stringtype> to uniprot, if you are using a UniprotKB-AC, and change to eggNOG if you are using a KOG ID. Your query goes to the <text> parameter. The JSON returned will look like:
+Change the `<stringtype>` to **uniprot**, if you are using a **UniprotKB-AC**, and change to **eggNOG** if you are using a **KOG ID**. Your query goes to the `<text>` parameter. The JSON returned will look like:
 
 * 0: Trinity ID;
 * 1: UniprotKB-AC;
