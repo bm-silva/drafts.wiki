@@ -55,11 +55,41 @@ To perform a search in our customized Uniprot ID Mapping, you must provide two p
 * refSeq - using NCBI's RefSeq ID;
 * ncbiTaxon - using NCBItaxon ID;
 
-Then, you need to use the following URL, change the `stringType` and `stringID` parameters:
+Then, you need to use the following URL, changing the `stringType` and `stringID` parameters:
 
 * `/api/fetchuniprotID/<stringType>/<stringID>`
 
+# Database IDs
+
+To perform a search using the API, you need to provide the database ID to indicate the specie an the number of reads used in the transcriptome assembly.
+All database ID's follow a pattern: `organism + number of million of reads` (e.g. aaegypti5, for _Aedes aegypti_ with 5 million reads used)
+
+| Specie |  5 Mi Database ID  |  12 Mi Database ID  |  25 Mi Database ID  |  50 Mi Database ID  |  75 Mi Database ID  |  100 Mi Database ID  |   All Reads Database ID  |
+| ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
+| _Aedes aegypti_ |`aaegypti5` | `aaegypti12` | `aaegypti25` | `aaegypti50` | `aaegypti75` | `aaegypti100` | `aaegypticomplete` |
+| _Apis mellifera_ |`amellifera5` | `amellifera12` | `amellifera25` | `amellifera50` | `amellifera75` | `amellifera100` | `amelliferacomplete` |
+| _Arabidopsis thaliana_ |`athaliana5` | `athaliana12` | `athaliana25` | `athaliana50` | `athaliana75` | `athaliana100` | `athalianacomplete` |
+| _Chlamydomonas reinhardtii_ |`creinhardtii5` | `creinhardtii12` | `creinhardtii25` | `creinhardtii50` | `creinhardtii75` | `creinhardtii100` | `creinhardtiicomplete` |
+| _Chlorella variabilis_ |`cvariabilis5` | `cvariabilis12` | `cvariabilis25` | `cvariabilis50` | `cvariabilis75` | `cvariabilis100` | `cvariabiliscomplete` |
+| _Drosophila melanogaster_ |`dmelanogaster5` | `dmelanogaster12` | `dmelanogaster25` | `dmelanogaster50` | `dmelanogaster75` | `dmelanogaster100` | `dmelanogastercomplete` |
+| _Glycine max_ |`gmax5` | `gmax12` | `gmax25` | `gmax50` | `gmax75` | `gmax100` | `gmaxcomplete` |
+| _Ixodes scapularis_ |`iscapularis5` | `iscapularis12` | `iscapularis25` | `iscapularis50` | `iscapularis75` | `iscapularis100` | `iscapulariscomplete` |
+| _Labeo rohita_ |`lrohita5` | `lrohita12` | `lrohita25` | `lrohita50` | `lrohita75` | `lrohita100` | `lrohitacomplete` |
+| _Leishmania major_ |`lmajor5` | `lmajor12` | `lmajor25` | `lmajor50` | `lmajor75` | `lmajor100` | `lmajorcomplete` |
+| _Oreochromis niloticus_ |`oniloticus5` | `oniloticus12` | `oniloticus25` | `oniloticus50` | `oniloticus75` | `oniloticus100` | `oniloticuscomplete` |
+| _Oryza sativa_ |`osativa5` | `osativa12` | `osativa25` | `osativa50` | `osativa75` | `osativa100` | `osativacomplete` |
+| _Pleurotus ostreatus_ |`postreatus5` | `postreatus12` | `postreatus25` | `postreatus50` | `postreatus75` | `postreatus100` | `postreatuscomplete` |
+| _Porphyra umbilicalis_ |`pumbilicalis5` | `pumbilicalis12` | `pumbilicalis25` | `pumbilicalis50` | `pumbilicalis75` | `pumbilicalis100` | `pumbilicaliscomplete` |
+| _Saccharomyces cerevisiae_ |`scerevisiae5` | `scerevisiae12` | `scerevisiae25` | `scerevisiae50` | `scerevisiae75` | `scerevisiae100` | `scerevisiaecomplete` |
+| _Schistosoma mansoni_ |`smansoni5` | `smansoni12` | `smansoni25` | `smansoni50` | `smansoni75` | `smansoni100` | `smansonicomplete` |
+| _Schizosaccharomyces pombe_ |`spombe5` | `spombe12` | `spombe25` | `spombe50` | `spombe75` | `spombe100` | `spombecomplete` |
+| _Trypanosoma cruzi CL Brener_ |`tcruzi5` | `tcruzi12` | `tcruzi25` | `tcruzi50` | `tcruzi75` | `tcruzi100` | `tcruzicomplete` |
+| _Xenopus tropicalis_ |`xtropicalis5` | `xtropicalis12` | `xtropicalis25` | `xtropicalis50` | `xtropicalis75` | `xtropicalis100` | `xtropicaliscomplete` |
+| _Zea mays_ |`zmays5` | `zmays12` | `zmays25` | `zmays50` | `zmays75` | `zmays100` | `zmayscomplete` |
+
 # Transcript Annotation
+
+To fetch transcript annotation 
 
 /api/<database_id>/getannotations/<textID>
 
