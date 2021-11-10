@@ -166,11 +166,15 @@ For each result, the returned JSON has 8 columns:
 
 To fetch expression data to build your own graph/table, we have 3 URL to perform the searches:
 
+***
+
 * `/api/<database_id>/database/<minFC>/<maxFDR>/<featureType>` - To get all expression data;
 
 * `/api/<database_id>/database/<minFC>/<maxFDR>/<featureType>/mostExpressed` - To get all expression data of most expressed genes/transcripts;
 
 * `/api/<database_id>/database/info/experiments` - To get information related to the samples and replicates of the chosen database;
+
+***
 
 Change the `<minFC>` and `<maxFDR>` parameters to filter results with a minimum Fold Change and a FDR cutoff respectively. The `<featureType>` (**G** or **T**) allows you to search for **Genes (G)** or **Transcripts (T)**.
 
@@ -210,10 +214,16 @@ Next, we have 3 URL to gather the FPKM values related to the genes/transcripts i
 
 ***
 
-This will return a JSON with 2 columns:
+This will return a JSON with 8 columns:
 
-* 0: Sample A Name;
-* 1: Sample B Name.
+* 0: Sample ID A;
+* 1: Sample ID B;
+* 2: Trinity ID;
+* 3: Feature type (G or T);
+* 4: Log AVG Expression;
+* 5: Log Fold Change;
+* 6: FDR value;
+* 7: Transcript Annotation.
 
 ***
 
@@ -222,6 +232,12 @@ This will return a JSON with 2 columns:
 * `/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/<minFC>/<maxFDR>/mostExpressed` - To get the heatmap parameters of the most expressed genes/transcripts
 
 ***
+
+This tow expression URL will return a JSON with 3 columns:
+
+* 0: Trinity ID;
+* 1: Replicate Name;
+* 2: FPKM value.
 
 Remember to change the `<sampleA>` and `<sampleB>` parameters with a valid available pair. The `<minFC>`, `<maxFDR>` and `<featureType>` parameters work similar as in the previous topic.
 
