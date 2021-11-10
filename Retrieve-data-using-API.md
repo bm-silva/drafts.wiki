@@ -127,9 +127,9 @@ For each result, the returned JSON has 12 columns:
 
 For the HMMER and Pfam data, we have 2 URL (change the `<text>` parameter to a proper term):
 
-/api/<database_id>/getHMMPfamresults/<text> - To fetch using Trinity ID;
+* `/api/<database_id>/getHMMPfamresults/<text>` - To fetch using Trinity ID;
 
-/api/<database_id>/getHMMPfamresults/pfamAC/<text> - To fetch using Pfam Accession
+* `/api/<database_id>/getHMMPfamresults/pfamAC/<text>` - To fetch using Pfam Accession
 
 For each result, the returned JSON has 8 columns:
 
@@ -143,7 +143,7 @@ For each result, the returned JSON has 8 columns:
 * 7: PFAM Domain Description;
 * 8: Domain Evalue;
 
-# Multi Sample expression heatmap
+# Multi Sample Expression HeatMap
 
 /api/<database_id>/database/<minFC>/<maxFDR>/<featureType> # get expression data
 
