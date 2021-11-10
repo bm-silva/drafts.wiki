@@ -276,8 +276,12 @@ Remember to set an available `<clusterID>` and `<clusterNumber>` parameters!
 
 To run a Diamond BlastP/BlastX with an our API its easy, just change de `<database_id>`, to you desired organism, and change use your query at the `<query>` parameter:
 
+***
+
 * `/<database_id>/blastp/<query>` - For BlastP
 * `/<database_id>/blastx/<query>` - For BlastX
+
+***
 
 This will return the following JSON:
 
@@ -297,7 +301,26 @@ This will return the following JSON:
 
 # Annotation all species
 
-/api/annotation_eggnog/<stringtype>/<textid>
+To use the API to search a eggNOG ID or a UniprotKB-AC in all species annotation, you can use the following URL:
+
+***
+
+* `/api/annotation_eggnog/<stringtype>/<text>`
+
+***
+
+Change the <stringtype> to uniprot, if you are using a UniprotKB-AC, and change to eggNOG if you are using a KOG ID. Your query goes to the <text> parameter. The JSON returned will look like:
+
+* 0: Trinity ID;
+* 1: UniprotKB-AC;
+* 2: Identity Percentage;
+* 3: UniprotKB-AC Coverage;
+* 4: Counts;
+* 5: TPM value;
+* 6: Organism;
+* 7: N. of Reads (Mi);
+* 8: eggNOG ID;
+* 9: BitScore.
 
 # Feature Report
 
