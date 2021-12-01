@@ -41,8 +41,8 @@ To fetch all data used in the index page, you can acesses the following paths:
 
 ***
 
-* `/databases/organisms_data.csv` - Get all information about the reads experiments;
-* `/databases/trinity_report.csv` - Get all trinity report data.
+* `http://bioinfo.icb.ufmg.br/trevis/databases/organisms_data.csv` - Get all information about the reads experiments;
+* `http://bioinfo.icb.ufmg.br/trevis/databases/trinity_report.csv` - Get all trinity report data.
 
 ***
 
@@ -63,7 +63,7 @@ Then, you need to use the following URL, changing the `stringType` and `stringID
 
 ***
 
-* `/api/fetchuniprotID/<stringType>/<stringID>`
+* `http://bioinfo.icb.ufmg.br/trevis/api/fetchuniprotID/<stringType>/<stringID>`
 
 ***
 
@@ -101,7 +101,7 @@ To fetch transcript annotation you need to provide the Database ID (`database_id
 
 ***
 
-* `/api/<database_id>/getannotations/<text>`
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/getannotations/<text>`
 
 ***
 
@@ -145,8 +145,8 @@ For the HMMER and Pfam data, we have 2 URL (change the `<text>` parameter to a p
 
 ***
 
-* `/api/<database_id>/getHMMPfamresults/<text>` - To fetch using Trinity ID;
-* `/api/<database_id>/getHMMPfamresults/pfamAC/<text>` - To fetch using Pfam Accession
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/getHMMPfamresults/<text>` - To fetch using Trinity ID;
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/getHMMPfamresults/pfamAC/<text>` - To fetch using Pfam Accession
 
 ***
 
@@ -168,11 +168,11 @@ To fetch expression data to build your own graph/table, we have 3 URL to perform
 
 ***
 
-* `/api/<database_id>/database/<minFC>/<maxFDR>/<featureType>` - To get all expression data;
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/<minFC>/<maxFDR>/<featureType>` - To get all expression data;
 
-* `/api/<database_id>/database/<minFC>/<maxFDR>/<featureType>/mostExpressed` - To get all expression data of most expressed genes/transcripts;
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/<minFC>/<maxFDR>/<featureType>/mostExpressed` - To get all expression data of most expressed genes/transcripts;
 
-* `/api/<database_id>/database/info/experiments` - To get information related to the samples and replicates of the chosen database;
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/info/experiments` - To get information related to the samples and replicates of the chosen database;
 
 ***
 
@@ -197,7 +197,7 @@ For the Cross-Sample differencial expression data, you can retrieve information 
 
 ***
 
-* `/api/<database_id>/database/info/samples` - This URL is also used to create the table present in the web page;
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/info/samples` - This URL is also used to create the table present in the web page;
 
 ***
 
@@ -210,7 +210,7 @@ Next, we have 3 URL to gather the FPKM values related to the genes/transcripts i
 
 ***
 
-* `/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/MAnV` - To get data for the MA and volcano graphs;
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/MAnV` - To get data for the MA and volcano graphs;
 
 ***
 
@@ -227,9 +227,9 @@ This will return a JSON with 8 columns:
 
 ***
 
-* `/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/<minFC>/<maxFDR>` - To get the heatmap parameters;
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/<minFC>/<maxFDR>` - To get the heatmap parameters;
 
-* `/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/<minFC>/<maxFDR>/mostExpressed` - To get the heatmap parameters of the most expressed genes/transcripts
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/crosssample/<sampleA>/<sampleB>/<featureType>/<minFC>/<maxFDR>/mostExpressed` - To get the heatmap parameters of the most expressed genes/transcripts
 
 ***
 
@@ -247,7 +247,7 @@ Similar to the  Cross-Sample DE Data topic, we have a URL to get the available c
 
 ***
 
-* `/api/<database_id>/database/crosssample/clusters/info` - Also used to create the table in the web interface to get all available clusters IDs and Numbers;
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/crosssample/clusters/info` - Also used to create the table in the web interface to get all available clusters IDs and Numbers;
 
 ***
 
@@ -260,7 +260,7 @@ This will return a JSON with 4 columns:
 
 ***
 
-* `/api/<database_id>/database/crosssample/clusters/<clusterID>/<clusterNumber>` - To get Trinity IDs and their FPKM values in the indicated cluster;
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/crosssample/clusters/<clusterID>/<clusterNumber>` - To get Trinity IDs and their FPKM values in the indicated cluster;
 
 ***
 
@@ -278,8 +278,8 @@ To run a Diamond BlastP/BlastX with an our API its easy, just change de `<databa
 
 ***
 
-* `/<database_id>/blastp/<query>` - For BlastP
-* `/<database_id>/blastx/<query>` - For BlastX
+* `http://bioinfo.icb.ufmg.br/trevis/<database_id>/blastp/<query>` - For BlastP
+* `http://bioinfo.icb.ufmg.br/trevis/<database_id>/blastx/<query>` - For BlastX
 
 ***
 
@@ -305,7 +305,7 @@ To use the API to search a eggNOG ID or a UniprotKB-AC in all species annotation
 
 ***
 
-* `/api/annotation_eggnog/<stringtype>/<text>`
+* `http://bioinfo.icb.ufmg.br/trevis/api/annotation_eggnog/<stringtype>/<text>`
 
 ***
 
@@ -328,7 +328,7 @@ To fetch data about a specific Trinity ID, we have the following URL:
 
 ***
 
-* `/api/<database_id>/database/featurereport/expression/<TrinityID>` - To get DE data
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/featurereport/expression/<TrinityID>` - To get DE data
 
 ***
 
@@ -341,7 +341,7 @@ JSON columns:
 
 ***
 
-* `/api/<database_id>/database/featurereport/expression/<featureType>/<TrinityID>` - To get DE data of the Trinity ID. Only for G or T (isoforms) at `<featureType>`
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/featurereport/expression/<featureType>/<TrinityID>` - To get DE data of the Trinity ID. Only for G or T (isoforms) at `<featureType>`
 
 ***
 
@@ -353,7 +353,7 @@ JSON columns:
 
 ***
 
-* `/api/<database_id>/database/featurereport/ORFS/graph/<TrinityID>` - To get ORF information. `<TrinityID>` must be a Isoform.
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/featurereport/ORFS/graph/<TrinityID>` - To get ORF information. `<TrinityID>` must be a Isoform.
 
 ***
 
@@ -369,7 +369,7 @@ JSON columns:
 
 ***
 
-* `/api/<database_id>/database/featurereport/data/<TrinityID>` - To get annotation and sequence information. `<TrinityID>` must be a Isoform.
+* `http://bioinfo.icb.ufmg.br/trevis/api/<database_id>/database/featurereport/data/<TrinityID>` - To get annotation and sequence information. `<TrinityID>` must be a Isoform.
 
 ***
 
